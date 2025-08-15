@@ -1,0 +1,12 @@
+INFO: System startup sequence initiated.
+INFO: Loading configuration from /etc/config.xml.
+DEBUG: Cache size set to 1024MB.
+WARNING: Deprecated API version used. Please upgrade.
+INFO: Network service started on port 8080.
+ERROR: Failed to connect to database: Connection refused.
+DEBUG: User 'admin' logged in from 192.168.1.100.
+INFO: Data processing task #1 started.
+ERROR: Null pointer exception in module 'DataProcessor' at line 256.
+WARNING: Disk space is running low (95% usage).
+INFO: Data processing task #1 finished.
+INFO: System shutting down.
